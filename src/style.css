@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap');
+
+:root { font-family: Manrope, sans-serif; color: #20201e; background: #f6f3ed; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+main { max-width: 1180px; margin: auto; padding: 0 36px 100px; }
+nav { height: 100px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #cbc6bd; }
+.brand { display: flex; gap: 12px; align-items: center; color: inherit; text-decoration: none; font-size: 20px; font-weight: 800; letter-spacing: -.8px; }
+.brand > span:last-child span { color: #ee6f52; }
+.brand-mark { width: 35px; height: 35px; background: #c9f1de; border-radius: 11px; display: grid; place-items: center; transform: rotate(-4deg); }
+.brand-mark .copy-icon { width: 21px; }
+.github-link { font: 500 12px 'DM Mono'; color: inherit; text-decoration: none; border-bottom: 1px solid; padding-bottom: 3px; }
+.hero { padding: 95px 0 100px; max-width: 850px; }
+.eyebrow, .label { font: 500 11px 'DM Mono'; letter-spacing: 2.2px; }
+.eyebrow { color: #e36146; margin-bottom: 24px; }
+h1 { font-size: clamp(64px, 9vw, 108px); line-height: .92; letter-spacing: -7px; margin: 0; font-weight: 800; }
+h1 em { color: #e76d51; font-style: normal; position: relative; }
+h1 em::after { content: ''; position: absolute; left: 2%; right: -3%; bottom: -6px; height: 10px; background: #f2bd55; border-radius: 50%; transform: rotate(-1deg); z-index: -1; }
+.intro { font-size: 19px; line-height: 1.7; color: #65615a; max-width: 610px; margin: 38px 0 0; }
+.intro code { font: 500 15px 'DM Mono'; background: #e4ded3; padding: 4px 8px; border-radius: 5px; color: #333; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 30px; }
+.section-heading > div { display: flex; align-items: baseline; gap: 15px; }
+.section-heading span { font: 500 11px 'DM Mono'; color: #e36146; }
+h2 { font-size: 31px; letter-spacing: -1.5px; margin: 0; }
+.section-heading > p { color: #8b857a; font-size: 13px; }
+.copy-grid { display: grid; grid-template-columns: 1.1fr 1.1fr .8fr; gap: 16px; }
+.copy-card { min-height: 245px; padding: 28px; border: 1px solid #b8b2a8; border-radius: 18px; display: flex; flex-direction: column; box-shadow: 4px 5px 0 #272624; }
+.mint { background: #c9efdd; }.lilac { background: #ddd4f4; }.peach { background: #f5cbbc; }
+.copy-card code, .copy-card > p { margin: 35px 0 28px; font: 500 14px/1.55 'DM Mono'; overflow-wrap: anywhere; flex: 1; }
+.copy-card button { border: 1px solid #292825; border-radius: 10px; background: #faf8f2; color: #222; height: 48px; padding: 0 17px; display: flex; justify-content: center; align-items: center; gap: 9px; font: 700 12px Manrope; cursor: pointer; transition: .18s ease; }
+.copy-card button:hover { transform: translateY(-2px); box-shadow: 0 4px 0 #292825; }
+.copy-card button.copied { background: #282725; color: #fff; transform: scale(.98); }
+.copy-icon { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.copy-icon .spark { fill: #f1b848; stroke-width: 1; }
+.how { padding-top: 105px; }
+.steps { border-top: 1px solid #cbc6bd; display: grid; grid-template-columns: repeat(3,1fr); }
+.steps > div { padding: 35px 40px 0 0; }
+.steps b { font: 500 12px 'DM Mono'; color: #e36146; }
+.steps h3 { font-size: 17px; margin: 19px 0 9px; }
+.steps p { color: #777168; font-size: 13px; line-height: 1.7; margin: 0; }
+footer { background: #252421; color: #a9a399; padding: 25px max(36px, calc((100vw - 1108px)/2)); display: flex; justify-content: space-between; font: 400 10px 'DM Mono'; letter-spacing: .7px; }
+@media (max-width: 760px) { main { padding: 0 20px 70px; } nav { height: 80px; } .hero { padding: 70px 0; } h1 { letter-spacing: -4px; } .copy-grid, .steps { grid-template-columns: 1fr; } .copy-card { min-height: 210px; } .steps > div { padding-top: 28px; } footer { padding: 24px 20px; flex-direction: column; gap: 8px; } }
